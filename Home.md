@@ -1,8 +1,8 @@
 Welcome to the Web Fundamentals for Journalists (Spring 2019) Wiki!
 
 **SLIDES**
-* [Class 2: Github and HTML](https://docs.google.com/presentation/d/1vEaF1fvhGHjB_p7v4FoF2mf7_YGF-OTLkJVRUwhLGYM/edit?usp=sharing)
-* [Class 3: Github](https://docs.google.com/presentation/d/1_pQKctPoE6kl9HxgNrBM925XELws3rV-tSLc-AJXwls/edit?usp=sharing) 
+* [Class 2: Github and HTML Basics](https://docs.google.com/presentation/d/1vEaF1fvhGHjB_p7v4FoF2mf7_YGF-OTLkJVRUwhLGYM/edit?usp=sharing)
+* [Class 3: HTML](https://docs.google.com/presentation/d/1_pQKctPoE6kl9HxgNrBM925XELws3rV-tSLc-AJXwls/edit?usp=sharing) 
 * [Class 4: CSS Basics Part I](https://docs.google.com/presentation/d/1UNzMS5tC_NWM0ls6ZOfDzCLcshVTIM5UHQZjUZYQzvg/edit?usp=sharing)
 
 **Other Resources**
