@@ -9,6 +9,7 @@ Welcome to the Web Fundamentals for Journalists (Spring 2019) Wiki!
 * [Class 7: CSS Frameworks](https://docs.google.com/presentation/d/1Xw54kmJRDe1wLVpVEg3hRrgIrszydbcF_zrvaBte95M/edit?usp=sharing)
 * [Class 8: Beginner Javascript](https://docs.google.com/presentation/d/1TqwNqpUE1DzsGjT_n0hWchWJLJi3pigMkrqq0m9QVZA/edit?usp=sharing)
 * [Class 9: Advanced Javascript](https://docs.google.com/presentation/d/1HP_CnvCDRH3Ko9LzEu-d7-69A69dwl8DEMYnA8g7-V8/edit?usp=sharing)
+* [Class 10: jQuery](https://docs.google.com/presentation/d/1bg0QT3lyaJ9ZIb_25LOI7hKR8beHsPfkE3XqSVuUnrM/edit?usp=sharing) 
 
 **Other Resources**
 * [How to upload files on Github](https://blog.github.com/2016-02-18-upload-files-to-your-repositories/) 
