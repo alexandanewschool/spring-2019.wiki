@@ -12,6 +12,7 @@ Welcome to the Web Fundamentals for Journalists (Spring 2019) Wiki!
 * [Class 10: jQuery](https://docs.google.com/presentation/d/1bg0QT3lyaJ9ZIb_25LOI7hKR8beHsPfkE3XqSVuUnrM/edit?usp=sharing) 
 * [Class 11: Web Design and Wireframing](https://docs.google.com/presentation/d/1_YhzXrtFAeDTyS_qdCr7wDhsjGXo8B-nQEYyYNlEh9k/edit?usp=sharing)
 * [Class 12: Charts](https://docs.google.com/presentation/d/1Hskuem1-lH4KMomqyvZP9Nzfk195kg6OxAJhNI_R8eY/edit?usp=sharing)
+* [Class 13: Adding your Final Projects to Github Pages](https://docs.google.com/presentation/d/13IytxouhYvlMS0kO1CfM8n2_shaH9f2b2ZAdNiWB_Ak/edit?usp=sharing) 
 
 **Other Resources**
 * [How to upload files on Github](https://blog.github.com/2016-02-18-upload-files-to-your-repositories/) 
